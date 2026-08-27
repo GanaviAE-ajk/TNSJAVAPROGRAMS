@@ -1,7 +1,0 @@
-INDEX VERSION 1.132+C:\Users\PRATHIBHA\Desktop\TNSGANUPROGRAMS\.metadata\.plugins\org.eclipse.jdt.core
-1865797976.index
-2487808250.index
-52519901.index
-4099247298.index
-906183420.index
-1918619740.index
