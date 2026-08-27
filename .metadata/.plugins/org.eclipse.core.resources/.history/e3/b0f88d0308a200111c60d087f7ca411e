@@ -1,0 +1,10 @@
+package methodoverriding_super;
+
+public class SuperWithMethod {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

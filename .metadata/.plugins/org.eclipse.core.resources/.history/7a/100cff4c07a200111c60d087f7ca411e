@@ -1,0 +1,10 @@
+package datatype_typecastingg;
+
+public class FoodOrder {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}
